@@ -1,0 +1,8 @@
+.DS_Store
+target/
+__pycache__/
+node_modules/
+*.xdf
+out/track.pcm
+out/state.bin
+out/jacket.rgba

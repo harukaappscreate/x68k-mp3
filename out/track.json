@@ -1,0 +1,20 @@
+{
+ "snapshotColdBootFrame": 432,
+ "jacketColdBootFrame": 600,
+ "jacketWidth": 256,
+ "jacketHeight": 256,
+ "trackFrames": 11609,
+ "titleReturnedAtFrame": 11610,
+ "sampleRate": 48000,
+ "channels": 2,
+ "volume": 3,
+ "peakRaw": 8557,
+ "peakScaled": 25671,
+ "clippedSamples": 0,
+ "pcmBytes": 37148800,
+ "pcmSha256": "59683260beeeb5c7ebb0122c3331c145636bf9d8785265f5b556c50b9c4099f4",
+ "seconds": 193.48333333333332,
+ "stateBytes": 3219369,
+ "stateSha256": "fb0d74ff668ff0c344fa558fcbe94ae471cf896046369a6def81ea8bd1d49282",
+ "jacketSha256": "4c0017e5394c9ccf31326a24604131b9cc832bbe4a124802cd9557ccbcede8a1"
+}

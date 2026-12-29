@@ -1,0 +1,6 @@
+# The song and the page are the same bytes: git must not change line ends in them
+deeper.html binary
+*.mp3 binary
+*.png binary
+*.gif binary
+*.wasm binary
